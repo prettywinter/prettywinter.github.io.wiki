@@ -1,1 +1,1 @@
-[hello](source/_posts/hello-world.md)
+[hello](https://github.com/prettywinter/prettywinter.github.io/blob/main/source/_posts/hello-world.md)
